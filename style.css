@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(112, 141, 141);
+    font-size: large;
+}
+
+.no-overflow {
+    background-color:#b2b2b2;
+    text-decoration-color: aliceblue;
+}
+
+.d-block {
+    
+  background-color: #f2f2f2;
+  padding: 12px;
+  text-align: center;
+  display: block;
+  justify-content: center;
+  font-size: medium;
+}
+
+.container {
+    background-color: #615c5c;
+}
+
+#course-footer {
+  color: #dbd2d2;
+  font-weight: bold;
+  display: block;
+  justify-content: center;
+}
+
+#back-to-top {
+  margin-left: 20px;
+  cursor: pointer;
+}
